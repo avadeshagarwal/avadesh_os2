@@ -130,7 +130,7 @@ export function GlobalSearch({ open, onOpenChange }: { open: boolean; onOpenChan
             </p>
           )}
           {query.trim() !== "" && results.length === 0 && (
-            <p className="px-3 py-8 text-center text-sm text-muted-foreground">No results for "{query}".</p>
+            <p className="px-3 py-8 text-center text-sm text-muted-foreground"> No results for &quot;{query}&quot;.</p>
           )}
           {Array.from(grouped.entries()).map(([kind, items]) => {
             const Icon = KIND_ICON[kind];
