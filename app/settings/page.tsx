@@ -147,7 +147,7 @@ export default function SettingsPage() {
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2"><Download className="h-4 w-4 text-accent" /> Data</CardTitle>
-          <CardDescription>Everything lives in your browser's local storage. Export a backup or move it to another device.</CardDescription>
+         <CardDescription>Everything lives in your browser&apos;s local storage. Export a backup or move it to another device.</CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="flex flex-wrap gap-2.5">
