@@ -36,7 +36,7 @@ export function GreetingHeader() {
           </h1>
           {todayFocus ? (
             <p className="mt-2.5 max-w-xl text-sm text-muted-foreground">
-              Today's focus:{" "}
+              Today&apos;s focus:{" "}
               <span className="font-medium text-foreground">{todayFocus.title}</span> — marked{" "}
               <span className="capitalize">{todayFocus.priority}</span> priority.
             </p>
